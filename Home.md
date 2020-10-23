@@ -7,9 +7,10 @@ PEBIL is a binary instrumentor. It is capable of parsing, analyzing, and modifyi
 Already know how to use PEBIL and just looking for more information on something? You can find that here:
 
 * [Basic Block Counting Tool](https://github.com/epanalytics/PEBIL/wiki/Basic-Block-Counting-Tool)
+* [Cache Simulation Tool]()
 * [Function Counter Tool](https://github.com/epanalytics/PEBIL/wiki/Function-Counting-Tool)
-* [Function PAPI Tool]()
-* [Function Timer Tool]()
+* [Function PAPI Tool](https://github.com/epanalytics/PEBIL/wiki/Function-Timer-Tool)
+* [Function Timer Tool](https://github.com/epanalytics/PEBIL/wiki/Function-Timer-Tool)
 
 
 ## About ##
