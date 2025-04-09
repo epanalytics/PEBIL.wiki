@@ -1,6 +1,11 @@
 # PEBIL #
 
-PEBIL is a binary instrumentor. It is capable of parsing, analyzing, and modifying a binary application. PEBIL produces information both statically (offline analysis of the binary) and dynamically (runtime analysis). When PEBIL is used to instrument an application, it also produces a .static file which contains all the static information PEBIL was able to extract from the binary. After running an instrumented application, additional output is automatically produced.
+PEBIL is a binary instrumenter. It is capable of parsing, analyzing, and modifying a binary application. PEBIL produces information both statically (offline analysis of the binary) and dynamically (runtime analysis). When PEBIL is used to instrument an application, it also produces a .static file which contains all the static information PEBIL was able to extract from the binary. After running an instrumented application, additional output is automatically produced.
+
+## SST Users ##
+
+Check out [this README](https://github.com/epanalytics/PEBIL/wiki/README-for-SST-Users) for instructions on building and running PEBIL 
+for use with SST.
 
 ## Quick Links ##
 
