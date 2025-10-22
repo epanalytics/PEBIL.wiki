@@ -7,7 +7,7 @@ PEBIL binary instrumentation package for use with SST's Ariel component.
 PEBIL can be used to instrument and run binaries on x86 systems. For
 arm-based systems, check out EP Analytic's EPAX toolkit.
 
-Direct any questions or comments to allysonc@epanalytics.com
+Direct any questions or comments to info@epanalytics.com
 
 ## Build
 
